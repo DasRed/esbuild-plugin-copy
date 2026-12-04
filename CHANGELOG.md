@@ -1,3 +1,9 @@
+## [2.0.1](https://github.com/DasRed/esbuild-plugin-copy/compare/v2.0.0...v2.0.1) (2026-12-04)
+
+### Bug Fixes
+
+* adding step by step guide link ([69d122c](https://github.com/DasRed/esbuild-plugin-copy/commit/69d122c34e78ac5f2ac9212a4af1cfc8bdf610da))
+
 ## [2.0.0](https://github.com/DasRed/esbuild-plugin-copy/compare/v1.0.2...v2.0.0) (2026-11-24)
 
 ### ⚠ BREAKING CHANGES
